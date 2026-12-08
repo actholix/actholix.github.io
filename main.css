@@ -765,3 +765,9 @@ body.home .menu-toggle.is-open {
     }
 
 }
+
+@media (max-width: 600px) {
+    body.home {
+        outline: 10px solid red !important;
+    }
+}
