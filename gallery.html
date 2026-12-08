@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GALLERY | ActHOLIX</title>
+
+    <!-- CSSファイルを参照する記述 -->
+    <link rel="stylesheet" href="basic.css">
+    <link rel="stylesheet" href="gallery.css">
+
+</head>
+
+<body class="subpage">
+
+    <!-- 固定ヘッダー -->
+    <header class="site-header">
+        <a href="index.html" class="logo-link">
+            <img src="image/ActHOLIX.rogo.PNG" class="rogo" alt="ActHOLIX">
+        </a>
+    </header>
+
+    <!-- メニューボタン -->
+    <button id="menuToggle" class="menu-toggle"
+        aria-label="メニューを開く" aria-expanded="false">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- メニュー画面 -->
+    <div id="menuOverlay" class="overlay">
+
+        <nav class="menu-grid">
+
+            <!-- HOME -->
+            <a href="index.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/home.png" class="normal" alt="HOME">
+                <img src="image/home2.png" class="hover" alt="">
+            </a>
+
+            <!-- NEWS -->
+            <a href="news.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/news.png" class="normal" alt="NEWS">
+                <img src="image/news2.png" class="hover" alt="">
+            </a>
+
+            <!-- WORKS -->
+            <a href="works.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/works.png" class="normal" alt="WORKS">
+                <img src="image/works2.png" class="hover" alt="">
+            </a>
+
+            <!-- ABOUT US -->
+            <a href="about.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/aboutus.png" class="normal" alt="ABOUT US">
+                <img src="image/aboutus2.png" class="hover" alt="">
+            </a>
+
+            <!-- GALLERY -->
+            <a href="gallery.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/gallery.png" class="normal" alt="GALLERY">
+                <img src="image/gallery2.png" class="hover" alt="">
+            </a>
+
+            <!-- CONTACT -->
+            <a href="contact.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/contact.png" class="normal" alt="CONTACT">
+                <img src="image/contact2.png" class="hover" alt="">
+            </a>
+
+        </nav>
+
+    </div>
+
+    <!-- =================================
+         GALLERYページ内容
+    ================================= -->
+
+    <main class="gallery-page">
+
+        <!-- ページタイトル -->
+        <div class="gallery-title">
+            <h1>GALLERY</h1>
+            <p>Creative Archive</p>
+        </div>
+
+        <!-- カテゴリー選択 -->
+        <nav class="gallery-filter">
+
+            <button class="filter-button active" data-filter="all">ALL</button>
+            <button class="filter-button" data-filter="script">SCRIPT</button>
+            <button class="filter-button" data-filter="photo">PHOTO</button>
+            <button class="filter-button" data-filter="design">DESIGN</button>
+            <button class="filter-button" data-filter="video">VIDEO</button>
+            <button class="filter-button" data-filter="other">OTHER</button>
+
+        </nav>
+
+        <!-- 作品一覧 -->
+        <section class="gallery-grid">
+
+            <!-- 作品①：脚本 -->
+            <a href="works/sample-script.pdf"
+               class="gallery-card"
+               data-category="script"
+               target="_blank">
+
+                <div class="gallery-image">
+                    <img src="image/sample-script.jpg" alt="脚本の表紙">
+                </div>
+
+                <div class="gallery-card-info">
+                    <span class="gallery-category">SCRIPT</span>
+                    <h2>作品タイトル</h2>
+                    <p class="gallery-author">作者：〇〇</p>
+                    <p class="gallery-description">
+                        作品についての紹介文が入ります。
+                    </p>
+                </div>
+
+            </a>
+
+            <!-- 作品②：写真 -->
+            <a href="image/sample-photo.jpg"
+               class="gallery-card"
+               data-category="photo"
+               target="_blank">
+
+                <div class="gallery-image">
+                    <img src="images/sample-photo.jpg" alt="作品写真">
+                </div>
+
+                <div class="gallery-card-info">
+                    <span class="gallery-category">PHOTO</span>
+                    <h2>作品タイトル</h2>
+                    <p class="gallery-author">作者：〇〇</p>
+                    <p class="gallery-description">
+                        写真についての紹介文が入ります。
+                    </p>
+                </div>
+
+            </a>
+
+            <!-- 作品③：デザイン -->
+            <a href="image/sample-design.jpg"
+               class="gallery-card"
+               data-category="design"
+               target="_blank">
+
+                <div class="gallery-image">
+                    <img src="image/sample-design.jpg" alt="デザイン作品">
+                </div>
+
+                <div class="gallery-card-info">
+                    <span class="gallery-category">DESIGN</span>
+                    <h2>作品タイトル</h2>
+                    <p class="gallery-author">作者：〇〇</p>
+                    <p class="gallery-description">
+                        デザインについての紹介文が入ります。
+                    </p>
+                </div>
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="basic.js"></script>
+    <script src="gallery.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,340 @@
+/* =================================
+   1. 固定ヘッダー・ロゴ
+================================= */
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 75px;
+
+    background-color: #FFFFB8;
+
+    z-index: 1000;
+}
+
+.logo-link {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: block;
+    width: 170px;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    line-height: 0;
+}
+
+.rogo {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+body {
+    background-color: #FFFFB8;
+}
+
+
+/* =================================
+   2. メニュー画面（オーバーレイ）
+================================= */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+
+    background-color: #FFFFB8;
+
+    /* 最初は非表示 */
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    /* 表示・非表示のアニメーション */
+    transition: opacity 0.5s ease, visibility 0.5s;
+
+    z-index: 1000;
+}
+
+/* メニューが開いた状態 */
+.overlay.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+
+/* =================================
+   3. メニュー項目（6つの扉）
+================================= */
+
+/* 6つの扉を並べる領域 */
+.menu-grid {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    /* 扉同士の間隔 */
+    column-gap: 10px;
+    row-gap: 10px;
+
+    /* グリッド全体の幅 */
+    width: min(600px, 95vw);
+}
+
+/* 各扉のリンク領域 */
+.menu-link {
+    position: relative;
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 1060 / 1410;
+
+    /* ===== 通常時の調整 ===== */
+    --normal-scale: 1;
+    --normal-x: 0px;
+    --normal-y: 0px;
+
+    /* ===== ホバー時の調整 ===== */
+    --hover-scale: 1;
+    --hover-x: 0px;
+    --hover-y: 0px;
+}
+
+/* 通常時の扉に合わせた判定範囲 */
+.hit-area {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 100%;
+    height: 100%;
+
+    transform:
+        translate(
+            calc(-50% + var(--normal-x)),
+            calc(-50% + var(--normal-y))
+        )
+        scale(var(--normal-scale));
+
+    z-index: 2;
+}
+
+/* 画像共通 */
+.menu-link img {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 100%;
+    height: auto;
+
+    transform-origin: center center;
+    transition: opacity 0.2s ease;
+
+    pointer-events: none;
+}
+
+/* 通常時の画像 */
+.menu-link .normal {
+    opacity: 1;
+
+    transform:
+        translate(
+            calc(-50% + var(--normal-x)),
+            calc(-50% + var(--normal-y))
+        )
+        scale(var(--normal-scale));
+}
+
+/* ホバー時の画像 */
+.menu-link .hover {
+    opacity: 0;
+
+    transform:
+        translate(
+            calc(-50% + var(--hover-x)),
+            calc(-50% + var(--hover-y))
+        )
+        scale(var(--hover-scale));
+}
+
+/* カーソルを合わせたとき */
+.menu-link:has(.hit-area:hover) .normal {
+    opacity: 0;
+}
+
+.menu-link:has(.hit-area:hover) .hover {
+    opacity: 1;
+}
+
+
+/* =================================
+   3-2. 個別の扉の位置・サイズ調整
+================================= */
+
+/* HOME */
+.menu-link:nth-child(1) {
+    --normal-x: -150px;
+    --normal-y: -80px;
+    --normal-scale: 1;
+
+    --hover-x: -75px;
+    --hover-y: -97px;
+    --hover-scale: 1.8;
+}
+
+/* NEWS */
+.menu-link:nth-child(2) {
+    --normal-x: 0px;
+    --normal-y: -80px;
+    --normal-scale: 1;
+
+    --hover-x: 80px;
+    --hover-y: -100px;
+    --hover-scale: 1.8;
+}
+
+/* WORKS */
+.menu-link:nth-child(3) {
+    --normal-x: 150px;
+    --normal-y: -80px;
+    --normal-scale: 1;
+
+    --hover-x: 224px;
+    --hover-y: -95px;
+    --hover-scale: 1.8;
+}
+
+/* ABOUT US */
+.menu-link:nth-child(4) {
+    --normal-x: -150px;
+    --normal-y: 80px;
+    --normal-scale: 1;
+
+    --hover-x: -80px;
+    --hover-y: 70px;
+    --hover-scale: 1.8;
+}
+
+/* GALLERY */
+.menu-link:nth-child(5) {
+    --normal-x: 0px;
+    --normal-y: 77px;
+    --normal-scale: 1;
+
+    --hover-x: 75px;
+    --hover-y: 65px;
+    --hover-scale: 1.8;
+}
+
+/* CONTACT */
+.menu-link:nth-child(6) {
+    --normal-x: 150px;
+    --normal-y: 80px;
+    --normal-scale: 1;
+
+    --hover-x: 230px;
+    --hover-y: 65px;
+    --hover-scale: 1.8;
+}
+
+
+/* =================================
+   4. メニューボタン
+================================= */
+
+.menu-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    width: 45px;
+    height: 45px;
+
+    background: none;
+    border: none;
+
+    cursor: pointer;
+    z-index: 1001;
+}
+
+/* 3本の線の共通設定 */
+.menu-toggle span {
+    position: absolute;
+
+    left: 5px;
+
+    width: 35px;
+    height: 2px;
+
+    background-color: #000000;
+
+    transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+/* 3本の線の初期位置 */
+.menu-toggle span:nth-child(1) {
+    top: 11px;
+}
+
+.menu-toggle span:nth-child(2) {
+    top: 21px;
+}
+
+.menu-toggle span:nth-child(3) {
+    top: 31px;
+}
+
+
+/* =================================
+   5. ≡ から ✕ への変形
+================================= */
+
+/* 1本目の線を斜めにする */
+.menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+}
+
+/* 真ん中の線を消す */
+.menu-toggle.is-open span:nth-child(2) {
+    opacity: 0;
+}
+
+/* 3本目の線を反対向きに斜めにする */
+.menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+}
+
+/* =================================
+   6. NEWSページ
+================================= */
+
+.subpage main {
+    padding-top: 100px;
+}
+
+
+/* =================================
+   ヘッダーロゴのホバー演出
+================================= */
+
+.logo-link {
+    transition: opacity 0.2s ease;
+}
+
+.logo-link:hover {
+    opacity: 0.7;
+}

@@ -1,0 +1,139 @@
+/* =================================
+   1. WORKSページ全体
+================================= */
+
+.works-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 110px;
+    padding-bottom: 80px;
+    color: #222;
+}
+
+
+/* =================================
+   2. ページタイトル
+================================= */
+
+.works-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.works-title h1 {
+    font-size: 52px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.works-title p {
+    font-size: 23px;
+    margin-top: 10px;
+}
+
+
+/* =================================
+   3. 公演一覧
+================================= */
+
+.works-list {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+
+/* =================================
+   4. 公演カード
+================================= */
+
+.works-card {
+    background-color: #fff;
+
+    border: 1px solid #eee;
+    border-radius: 24px;
+
+    padding: 35px 40px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =================================
+   5. 公演タイトル
+================================= */
+
+.works-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.works-group {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.works-heading h2 {
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.works-credit {
+    font-size: 19px;
+    margin: 0;
+}
+
+
+/* =================================
+   6. 公演情報・フライヤー
+================================= */
+
+.works-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 40px;
+}
+
+
+/* =================================
+   7. 左側：公演情報
+================================= */
+
+.works-info {
+    text-align: center;
+}
+
+.works-detail {
+    margin-bottom: 30px;
+}
+
+.works-detail h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.works-detail p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+
+/* =================================
+   8. 右側：フライヤー
+================================= */
+
+.works-flyer {
+    width: 100%;
+}
+
+.works-flyer img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 630px;
+    object-fit: contain;
+    border-radius: 16px;
+}

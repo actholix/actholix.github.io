@@ -1,0 +1,115 @@
+/* =================================
+   1. ABOUT USページ全体
+================================= */
+
+.about-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 110px;
+    padding-bottom: 80px;
+    color: #222;
+}
+
+
+/* =================================
+   2. ページタイトル
+================================= */
+
+.about-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-title h1 {
+    font-size: 52px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.about-title p {
+    font-size: 23px;
+    margin-top: 10px;
+}
+
+
+/* =================================
+   3. 紹介一覧
+================================= */
+
+.about-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+/* =================================
+   4. 紹介カード
+================================= */
+
+.about-card {
+    background-color: #fff;
+
+    border: 1px solid #eee;
+    border-radius: 24px;
+
+    padding: 35px 40px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =================================
+   5. カードタイトル
+================================= */
+
+.about-card h2 {
+    font-size: 27px;
+    font-weight: normal;
+    text-align: center;
+    margin: 0 0 25px;
+}
+
+
+/* =================================
+   6. 紹介文
+================================= */
+
+.about-card > p {
+    font-size: 19px;
+    line-height: 2;
+    margin: 0;
+    text-align: center;
+}
+
+
+/* =================================
+   7. 基本情報
+================================= */
+
+.about-info {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.about-info p {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    font-size: 19px;
+    line-height: 1.8;
+
+    margin: 12px 0;
+}
+
+.about-info strong {
+    width: 120px;
+    text-align: right;
+}
+
+.about-info span {
+    width: 200px;
+    text-align: left;
+}

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWS | ActHOLIX</title>
+
+    <!-- 共通CSS -->
+    <link rel="stylesheet" href="basic.css">
+
+    <!-- NEWS専用CSS -->
+    <link rel="stylesheet" href="news.css">
+
+</head>
+
+<body class="subpage">
+
+    <!-- 固定ヘッダー -->
+    <header class="site-header">
+        <a href="index.html" class="logo-link">
+            <img src="image/ActHOLIX.rogo.PNG" class="rogo" alt="ActHOLIX">
+        </a>
+    </header>
+
+    <!-- メニューボタン -->
+    <button id="menuToggle" class="menu-toggle"
+        aria-label="メニューを開く" aria-expanded="false">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- メニュー画面 -->
+    <div id="menuOverlay" class="overlay">
+
+        <nav class="menu-grid">
+
+            <!-- HOME -->
+            <a href="index.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/home.png" class="normal" alt="HOME">
+                <img src="image/home2.png" class="hover" alt="">
+            </a>
+
+            <!-- NEWS -->
+            <a href="news.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/news.png" class="normal" alt="NEWS">
+                <img src="image/news2.png" class="hover" alt="">
+            </a>
+
+            <!-- WORKS -->
+            <a href="works.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/works.png" class="normal" alt="WORKS">
+                <img src="image/works2.png" class="hover" alt="">
+            </a>
+
+            <!-- ABOUT US -->
+            <a href="about.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/aboutus.png" class="normal" alt="ABOUT US">
+                <img src="image/aboutus2.png" class="hover" alt="">
+            </a>
+
+            <!-- GALLERY -->
+            <a href="gallery.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/gallery.png" class="normal" alt="GALLERY">
+                <img src="image/gallery2.png" class="hover" alt="">
+            </a>
+
+            <!-- CONTACT -->
+            <a href="contact.html" class="menu-link">
+                <span class="hit-area"></span>
+                <img src="image/contact.png" class="normal" alt="CONTACT">
+                <img src="image/contact2.png" class="hover" alt="">
+            </a>
+
+        </nav>
+
+    </div>
+
+    <!-- =================================
+         NEWSページ内容
+    ================================= -->
+
+    <main class="news-page">
+
+        <!-- ページタイトル -->
+        <div class="news-title">
+            <h1>次回公演</h1>
+            <p>News & Information</p>
+        </div>
+
+        <!-- 公演情報一覧 -->
+        <section class="performance-list">
+
+            <!-- 公演情報① -->
+            <article class="performance-card">
+
+                <!-- 公演タイトル -->
+                <div class="performance-heading">
+
+                    <p class="performance-group">
+                        劇団ActHOLIX第1回本公演
+                    </p>
+
+                    <h2>
+                        『あ』
+                    </h2>
+
+                    <p class="performance-credit">
+                        作｜あ　演出｜あ
+                    </p>
+
+                </div>
+
+                <!-- 公演情報とフライヤー -->
+                <div class="performance-content">
+
+                    <!-- 左側：文字情報 -->
+                    <div class="performance-info">
+
+                        <div class="detail-section">
+                            <h3>【日程】</h3>
+
+                            <p>
+                                <strong>2027年5月3日(月)</strong>
+                                <span>19:00</span>
+                            </p>
+
+                            <p>
+                                <strong>5月4日(火)</strong>
+                                <span>13:30 / 18:00</span>
+                            </p>
+
+                            <p>
+                                <strong>5月5日(水)</strong>
+                                <span>13:30</span>
+                            </p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>【会場】</h3>
+                            <p>あ</p>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3>【料金】</h3>
+                            <p>あ</p>
+                        </div>
+
+                        <!-- 補足情報 -->
+                        <ul class="performance-notes">
+                            <li>上演時間約60分</li>
+                            <li>受付開始・開場は開演の30分前</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- 右側：フライヤー -->
+                    <div class="performance-flyer">
+
+                        <img src="image/bird1.jpg"alt="公演フライヤー">
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="basic.js"></script>
+
+</body>
+</html>

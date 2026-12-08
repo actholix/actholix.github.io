@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ActHOLIX</title>
+
+<!-- cssファイルを参照する記述 -->
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<!-- homeはトップページであることを示すクラス -->
+<body class="home">
+
+
+    <!-- ① ロゴ -->
+    <p>
+        <img src="image/ActHOLIX.rogo.PNG" class="rogo" alt="ActHOLIX">
+    </p>
+
+    <!-- ③ 扉 -->
+    <div class="center">
+
+        <div class="image">
+            <a href="#" id="doorLink">
+
+                <!-- 通常時の扉 -->
+                <img src="image/door.png" class="normal" alt="扉">
+
+                <!-- マウスを乗せたときの扉 -->
+                <img src="image/doorhoevsky.png" class="hover" alt="扉を開く">
+
+            </a>
+        </div>
+
+    </div>
+
+<!-- ② 次回公演情報 -->
+<div class="next-stage">
+
+    <!-- 次回公演の見出し画像 -->
+    <div class="next-stage-title">
+        <img src="image/nextstage.png" alt="次回公演">
+    </div>
+
+    <!-- フライヤー：クリックするとNEWSページへ -->
+    <a href="news.html" class="next-stage-flyer">
+        <img src="image/noimage.png" alt="次回公演のフライヤー">
+    </a>
+
+</div>
+
+<!-- ④ SNSリンク -->
+    <div class="sns-links">
+
+        <!-- X -->
+        <a href="https://x.com/actholix?s=11"
+           class="sns-link sns-x"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="X">
+            <img src="image/X.png" alt="X">
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/actholix?evlk=MXBqcWhnZXdlNGhnbg%3D%3D&utm_source=qr"
+           class="sns-link sns-instagram"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Instagram">
+            <img src="image/instagram.png" alt="Instagram">
+        </a>
+
+    </div>
+
+    <!-- ④ メニューボタン -->
+    <button id="menuToggle" class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+
+        <!-- 3本の線で≡と✕を表現する -->
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+  
+<!-- ⑤ メニュー画面 -->
+<div id="menuOverlay" class="overlay">
+
+    <nav class="menu-grid">
+
+        <!-- HOME -->
+        <a href="index.html" class="menu-link">
+            <span class="hit-area"></span>
+            <img src="image/home.png" class="normal" alt="HOME">
+            <img src="image/home2.png" class="hover" alt="">
+        </a>
+
+        <!-- NEWS -->
+        <a href="news.html" class="menu-link">
+            <span class="hit-area"></span>
+            <img src="image/news.png" class="normal" alt="NEWS">
+            <img src="image/news2.png" class="hover" alt="">
+        </a>
+
+        <!-- WORKS -->
+        <a href="works.html" class="menu-link">
+            <span class="hit-area"></span>
+            <img src="image/works.png" class="normal" alt="WORKS">
+            <img src="image/works2.png" class="hover" alt="">
+        </a>
+
+        <!-- ABOUT US -->
+        <a href="about.html" class="menu-link">
+            <span class="hit-area"></span>
+            <img src="image/aboutus.png" class="normal" alt="ABOUT US">
+            <img src="image/aboutus2.png" class="hover" alt="">
+        </a>
+
+        <!-- GALLERY -->
+        <a href="gallery.html" class="menu-link">
+            <span class="hit-area"></span>
+            <img src="image/gallery.png" class="normal" alt="GALLERY">
+            <img src="image/gallery2.png" class="hover" alt="">
+        </a>
+
+        <!-- CONTACT -->
+        <a href="contact.html" class="menu-link">
+            <span class="hit-area"></span>
+            <img src="image/contact.png" class="normal" alt="CONTACT">
+            <img src="image/contact2.png" class="hover" alt="">
+        </a>
+
+    </nav>
+
+</div>
+
+    <!-- ⑥ JavaScriptの読み込み -->
+    <script src="script.js"></script>
+
+</body>
+</html>
