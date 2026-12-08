@@ -765,11 +765,3 @@ body.home .menu-toggle.is-open {
     }
 
 }
-
-/* =================================
-   テスト：CSS読み込み確認
-================================= */
-
-body.home {
-    outline: 10px solid red !important;
-}
