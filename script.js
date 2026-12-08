@@ -83,30 +83,16 @@ doorLink.addEventListener("click", function(event) {
 
 });
 
-
 /* =================================
    6. メニュー項目をクリックしたとき
 ================================= */
 
 menuLinks.forEach(function(link) {
 
-    link.addEventListener("click", function(event) {
+    link.addEventListener("click", function() {
 
-        // 通常のページ移動を一旦止める
-        event.preventDefault();
-
-        // 遷移先のURLを取得
-        const destination = link.href;
-
-        // メニューを閉じる（✕から≡へ）
-        closeMenu();
-
-        // アニメーションが終わってからページ遷移
-        setTimeout(function() {
-
-            window.location.href = destination;
-
-        }, 400);
+        // メニューを閉じずに、そのままページ遷移
+        // 遷移先のHTMLでメニューは初期状態に戻る
 
     });
 
