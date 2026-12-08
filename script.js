@@ -85,6 +85,7 @@ doorLink.addEventListener("click", function(event) {
 
 
 
+
 /* =================================
    6. メニュー項目をクリックしたとき
 ================================= */
@@ -93,14 +94,18 @@ menuLinks.forEach(function(link) {
 
     link.addEventListener("click", function(event) {
 
-        // 通常のページ遷移を一旦止める
         event.preventDefault();
 
-        // 遷移先を取得
-        const destination = link.href;
+        // メニューを閉じるアニメーションを停止
+        menuOverlay.style.transition = "none";
 
-        // メニューを開いたまま、すぐに遷移
-        window.location.href = destination;
+        // メニューを完全に表示した状態に固定
+        menuOverlay.style.opacity = "1";
+        menuOverlay.style.visibility = "visible";
+        menuOverlay.style.pointerEvents = "auto";
+
+        // ページ遷移
+        window.location.href = link.href;
 
     });
 
