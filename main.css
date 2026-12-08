@@ -622,3 +622,146 @@ body.home .menu-toggle.is-open {
 .next-stage:has(.next-stage-flyer:hover) .next-stage-title img {
     animation: shake 0.2s ease-in-out infinite;
 }
+
+/* =================================
+   13. スマートフォン専用ホーム画面
+================================= */
+
+@media (max-width: 600px) {
+
+    /* -----------------------------
+       ① ロゴ
+    ----------------------------- */
+
+    .home .rogo {
+        width: 200px;
+
+        top: 15px;
+        left: 0;
+    }
+
+
+    /* -----------------------------
+       ② NEXT STAGE
+    ----------------------------- */
+
+    .home .next-stage {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+
+        transform: none;
+
+        width: 85%;
+        max-width: 320px;
+
+        margin: 35px auto 0;
+
+        text-align: center;
+    }
+
+    .home .next-stage-title img {
+        width: 45%;
+
+        margin: 0 auto 12px;
+    }
+
+    .home .next-stage-flyer img {
+        width: 75%;
+
+        margin: 0 auto;
+    }
+
+
+    /* -----------------------------
+       ③ 扉
+    ----------------------------- */
+
+    .home .center {
+        margin-top: 35px;
+        text-align: center;
+    }
+
+    .home .image {
+        width: min(62vw, 220px);
+        height: min(62vw, 220px);
+
+        /* 通常画像 */
+        --normal-scale: 1;
+        --normal-x: 0px;
+        --normal-y: -37px;
+
+        /* ホバー画像 */
+        --hover-scale: 1.78;
+        --hover-x: 80px;
+        --hover-y: -51px;
+    }
+
+    /* リンク領域にサイズを持たせる */
+    .home .image a {
+        display: block;
+
+        width: 100%;
+        height: 100%;
+    }
+
+    /* スマホではマウスホバーを無効化 */
+    .home .image:hover .normal {
+        opacity: 1;
+    }
+
+    .home .image:hover .hover {
+        opacity: 0;
+    }
+
+    /* 画面中央に来たときだけホバー画像を表示 */
+    .home .image a.mobile-active .normal {
+        opacity: 0;
+    }
+
+    .home .image a.mobile-active .hover {
+        opacity: 1;
+    }
+
+
+    /* -----------------------------
+       ④ SNS
+    ----------------------------- */
+
+    .home .sns-links {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        transform: none;
+
+        display: flex;
+        flex-direction: row;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 35px;
+
+        width: 100%;
+
+        margin: 35px auto 50px;
+    }
+
+    .home .sns-x,
+    .home .sns-instagram {
+        transform: none;
+    }
+
+    .home .sns-x {
+        --sns-size: 42px;
+    }
+
+    .home .sns-instagram {
+        --sns-size: 42px;
+    }
+
+}
