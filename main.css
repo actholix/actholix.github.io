@@ -766,8 +766,10 @@ body.home .menu-toggle.is-open {
 
 }
 
-@media (max-width: 600px) {
-    body.home {
-        outline: 10px solid red !important;
-    }
+/* =================================
+   テスト：CSS読み込み確認
+================================= */
+
+body.home {
+    outline: 10px solid red !important;
 }
