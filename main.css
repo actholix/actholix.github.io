@@ -695,7 +695,7 @@ body.home .menu-toggle.is-open {
 
         /* ホバー画像 */
         --hover-scale: 1.78;
-        --hover-x: 65px;
+        --hover-x: 55px;
         --hover-y: -51px;
     }
 
