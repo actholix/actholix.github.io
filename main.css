@@ -663,13 +663,13 @@ body.home .menu-toggle.is-open {
     }
 
     .home .next-stage-title img {
-        width: 45%;
+        width: 35%;
 
         margin: 0 auto 12px;
     }
 
     .home .next-stage-flyer img {
-        width: 75%;
+        width: 65%;
 
         margin: 0 auto;
     }
@@ -685,8 +685,8 @@ body.home .menu-toggle.is-open {
     }
 
     .home .image {
-        width: min(75vw, 280px);
-        height: min(75vw, 280px);
+        width: min(65vw, 250px);
+        height: min(65vw, 250px);
 
         /* 通常画像 */
         --normal-scale: 1;
@@ -757,11 +757,11 @@ body.home .menu-toggle.is-open {
     }
 
     .home .sns-x {
-        --sns-size: 150px;
+        --sns-size: 100px;
     }
 
     .home .sns-instagram {
-        --sns-size: 150px;
+        --sns-size: 100px;
     }
 
 }
