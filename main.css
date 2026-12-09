@@ -695,7 +695,7 @@ body.home .menu-toggle.is-open {
 
         /* ホバー画像 */
         --hover-scale: 1.78;
-        --hover-x: 80px;
+        --hover-x: 65px;
         --hover-y: -51px;
     }
 
@@ -757,11 +757,11 @@ body.home .menu-toggle.is-open {
     }
 
     .home .sns-x {
-        --sns-size: 80px;
+        --sns-size: 50px;
     }
 
     .home .sns-instagram {
-        --sns-size: 80px;
+        --sns-size: 50px;
     }
 
 }
