@@ -765,3 +765,22 @@ body.home .menu-toggle.is-open {
     }
 
 }
+
+/* =================================
+   スマホ：横スクロール防止
+================================= */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    body.home {
+        margin: 0;
+    }
+
+}
