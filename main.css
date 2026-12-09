@@ -680,13 +680,13 @@ body.home .menu-toggle.is-open {
     ----------------------------- */
 
     .home .center {
-        margin-top: 80px;
+        margin-top: 150px;
         text-align: center;
     }
 
     .home .image {
-        width: min(62vw, 220px);
-        height: min(62vw, 220px);
+        width: min(75vw, 280px);
+        height: min(75vw, 280px);
 
         /* 通常画像 */
         --normal-scale: 1;
