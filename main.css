@@ -685,8 +685,8 @@ body.home .menu-toggle.is-open {
     }
 
     .home .image {
-        width: min(35vw, 250px);
-        height: min(35vw, 250px);
+        width: min(38vw, 250px);
+        height: min(38vw, 250px);
 
         /* 通常画像 */
         --normal-scale: 1;
