@@ -83,9 +83,6 @@ doorLink.addEventListener("click", function(event) {
 
 });
 
-
-
-
 /* =================================
    6. メニュー項目をクリックしたとき
 ================================= */
@@ -110,3 +107,60 @@ menuLinks.forEach(function(link) {
     });
 
 });
+
+
+/* =================================
+   7. スマホ版：扉のスクロール演出
+================================= */
+
+const mobileQuery = window.matchMedia("(max-width: 600px)");
+
+let doorObserver = null;
+
+function setupMobileDoorEffect() {
+
+    // 以前の監視を解除
+    if (doorObserver) {
+        doorObserver.disconnect();
+        doorObserver = null;
+    }
+
+    // いったん通常画像に戻す
+    doorLink.classList.remove("mobile-active");
+
+    // PCでは通常のマウスホバーを使用
+    if (!mobileQuery.matches) {
+        return;
+    }
+
+    // 扉全体を監視対象にする
+    const doorArea = document.querySelector(".home .image");
+
+    if (!doorArea) return;
+
+    doorObserver = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+                doorLink.classList.add("mobile-active");
+            } else {
+                doorLink.classList.remove("mobile-active");
+            }
+
+        });
+
+    }, {
+        root: null,
+        rootMargin: "-35% 0px -35% 0px",
+        threshold: 0
+    });
+
+    doorObserver.observe(doorArea);
+}
+
+// 初回設定
+setupMobileDoorEffect();
+
+// 画面幅が変わったときにも再設定
+mobileQuery.addEventListener("change", setupMobileDoorEffect);
