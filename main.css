@@ -784,3 +784,79 @@ body.home .menu-toggle.is-open {
     }
 
 }
+
+/* =================================
+   スマートフォン専用：テキストメニュー
+================================= */
+
+/* PCでは文字を非表示 */
+.menu-text {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    /* メニュー全体 */
+    .menu-grid {
+        width: 85vw;
+
+        grid-template-columns: 1fr;
+
+        column-gap: 0;
+        row-gap: 8px;
+
+        top: 50%;
+        left: 50%;
+
+        transform: translate(-50%, -50%);
+    }
+
+    /* 各メニュー項目 */
+    .menu-link {
+        width: 100%;
+        height: auto;
+
+        aspect-ratio: auto;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 10px 0;
+
+        text-decoration: none;
+    }
+
+    /* 扉の画像を非表示 */
+    .menu-link img {
+        display: none;
+    }
+
+    /* 扉の判定範囲も非表示 */
+    .menu-link .hit-area {
+        display: none;
+    }
+
+    /* テキストを表示 */
+    .menu-text {
+        display: block;
+
+        position: relative;
+        z-index: 3;
+
+        color: #222222;
+
+        font-size: 22px;
+        font-weight: normal;
+
+        letter-spacing: 3px;
+
+        text-align: center;
+    }
+
+    /* タップ時の視覚的な反応 */
+    .menu-link:active .menu-text {
+        opacity: 0.5;
+    }
+
+}
