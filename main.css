@@ -663,13 +663,13 @@ body.home .menu-toggle.is-open {
     }
 
     .home .next-stage-title img {
-        width: 35%;
+        width: 20%;
 
         margin: 0 auto 12px;
     }
 
     .home .next-stage-flyer img {
-        width: 65%;
+        width: 55%;
 
         margin: 0 auto;
     }
@@ -685,8 +685,8 @@ body.home .menu-toggle.is-open {
     }
 
     .home .image {
-        width: min(65vw, 250px);
-        height: min(65vw, 250px);
+        width: min(50vw, 250px);
+        height: min(50vw, 250px);
 
         /* 通常画像 */
         --normal-scale: 1;
