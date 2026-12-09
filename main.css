@@ -757,11 +757,11 @@ body.home .menu-toggle.is-open {
     }
 
     .home .sns-x {
-        --sns-size: 100px;
+        --sns-size: 80px;
     }
 
     .home .sns-instagram {
-        --sns-size: 100px;
+        --sns-size: 80px;
     }
 
 }
