@@ -164,3 +164,187 @@
     object-fit: contain;
     border-radius: 16px;
 }
+
+
+/* =================================
+   10. スマートフォン対応
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* =================================
+       NEWSページ全体
+    ================================= */
+
+    .news-page {
+        width: 92%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding-top: 100px;
+        padding-bottom: 50px;
+    }
+
+
+    /* =================================
+       ページタイトル
+    ================================= */
+
+    .news-title {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .news-title h1 {
+        font-size: 36px;
+        font-weight: normal;
+    }
+
+    .news-title p {
+        font-size: 16px;
+        margin-top: 5px;
+    }
+
+
+    /* =================================
+       公演情報一覧
+    ================================= */
+
+    .performance-list {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+
+    /* =================================
+       公演情報カード
+    ================================= */
+
+    .performance-card {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 25px 18px;
+        border-radius: 18px;
+    }
+
+
+    /* =================================
+       公演タイトル
+    ================================= */
+
+    .performance-heading {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .performance-group {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .performance-heading h2 {
+        font-size: 27px;
+        margin-bottom: 8px;
+    }
+
+    .performance-credit {
+        font-size: 15px;
+    }
+
+
+    /* =================================
+       公演情報・フライヤー
+       スマホでは縦並び
+    ================================= */
+
+    .performance-content {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+
+    /* =================================
+       フライヤー
+       タイトルの直下に配置
+    ================================= */
+
+    .performance-flyer {
+        order: 1;
+        width: 100%;
+        text-align: center;
+    }
+
+    .performance-flyer img {
+        display: block;
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+        border-radius: 12px;
+        margin: 0 auto;
+    }
+
+
+    /* =================================
+       公演情報
+       フライヤーの下に配置
+    ================================= */
+
+    .performance-info {
+        order: 2;
+        width: 100%;
+        text-align: center;
+    }
+
+    .detail-section {
+        margin-bottom: 25px;
+    }
+
+    .detail-section h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .detail-section p {
+        font-size: 15px;
+        line-height: 1.8;
+        margin: 6px 0;
+    }
+
+
+    /* =================================
+       日程・時間
+    ================================= */
+
+    .detail-section strong {
+        display: inline-block;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .detail-section span {
+        display: inline-block;
+        min-width: 0;
+        margin-left: 8px;
+        text-align: left;
+        font-size: 14px;
+    }
+
+
+    /* =================================
+       補足情報
+    ================================= */
+
+    .performance-notes {
+        display: inline-block;
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.8;
+        padding-left: 20px;
+        margin-top: 15px;
+    }
+
+}
+
