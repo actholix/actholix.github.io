@@ -402,7 +402,7 @@ body.home .menu-toggle.is-open {
     position: fixed;
 
     left: 7%;
-    top: 50%;
+    top: 45%;
     transform: translateY(-50%);
 
     width: 350px;
